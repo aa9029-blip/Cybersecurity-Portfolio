@@ -17,8 +17,8 @@ I am a **Faculty of Science student majoring in Chemistry & Physics**, applying 
 
 | # | Project / Lab | Core Domain | Status |
 | :--- | :--- | :--- | :--- |
-| 01 | [**Professional Security Statement**](./01-Security-Statement/) | Security Mindset & Positioning | 🟢 Completed |
-| 02 | Internal Security Audit | Risk Assessment & Controls | ⚪ Upcoming |
+| 01 | [**Professional Security Statement**](./01-Security-Statement/) | Security Mindset & Positioning | 🟢 Completed | | 02 | [**Internal Security Audit**]
+| 02 | [**Internal Security Audit**](./02_Internal_Security_Audit/) | Risk Assessment & Controls | 🟢 Completed |
 | 03 | Network Architecture & Security Analysis | Network Defense & Traffic Analysis | ⚪ Upcoming |
 | 04 | Linux File Permissions & Access Control | Linux Administration | ⚪ Upcoming |
 | 05 | SQL Filtering for Security Investigations | Database Querying & Log Analysis | ⚪ Upcoming |
