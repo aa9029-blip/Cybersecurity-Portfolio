@@ -36,6 +36,7 @@ The IT department used the packet capture tool `tcpdump` to analyze network traf
 
 ### Likely Root Cause
 A Distributed Denial of Service (DDoS) attack overwhelming the DNS server with excessive traffic, preventing it from processing legitimate domain resolution requests.
+📄 **[Download Full Incident Report (PDF)](./DNS_ICMP_Incident_Report.pdf)**
 ---
 
 ## 🚨 Case Study 2: Web Server Outage (TCP SYN Flood)
