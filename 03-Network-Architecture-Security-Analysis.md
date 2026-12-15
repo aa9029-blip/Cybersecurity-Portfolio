@@ -80,3 +80,4 @@ Investigation of a security breach on **yummyrecipesforme.com** involving an una
 ### 🛡️ Security Recommendation
 * **Control:** Implement a strict **Account Lockout Policy (Limiting Failed Login Attempts)** paired with strong, non-default password requirements.
 * **Justification:** Limiting consecutive failed login attempts blocks automated password-guessing scripts after a few tries, stopping brute force attacks before valid credentials can be compromised.
+* 📄 **Original Incident Report:** [View Full Report Document](./Security%20incident%20report%20template.pdf)
