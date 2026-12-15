@@ -59,3 +59,24 @@ A Distributed Denial of Service (DDoS) attack overwhelming the DNS server with e
 * **Long-Term Defense (Against IP Spoofing):** Recommended implementing **SYN Cookies** (to avoid allocating memory before a valid `ACK` is received) and **Rate Limiting** via a Next-Generation Firewall (NGFW).
 
 📄 **[Download Full Incident Report (PDF)](./cyber%20security%20incident%20report.pdf)**
+---
+
+## 🛡️ Incident Report 3: Website Compromise & Brute Force Analysis
+
+### 📌 Overview
+Investigation of a security breach on **yummyrecipesforme.com** involving an unauthorized administrative takeover, malicious script injection, and visitor redirection to a malware-hosting domain (`greatrecipesforme.com`).
+
+### 🌐 Network Protocols Identified
+* **HTTP (Hypertext Transfer Protocol):** Used to request web pages (`GET /`) and deliver the malicious executable (`GET /free_recipes_update.exe`) over port 80.
+* **DNS (Domain Name System):** Resolved domain names (`yummyrecipesforme.com` and `greatrecipesforme.com`) into IP addresses (`203.0.113.22` and `198.51.100.45`).
+* **TCP (Transmission Control Protocol):** Managed connection establishment (`SYN`, `SYN-ACK`, `ACK`) and reliable packet delivery (`PSH-ACK`).
+* **IP (Internet Protocol):** Handled packet routing between the local sandbox machine, DNS servers, and external web hosts.
+
+### 📋 Incident Summary & Findings
+* **Attack Vector:** A former employee executed a successful **brute force attack** against the administrative login panel, exploiting an unchanged default password and the absence of login attempt restrictions.
+* **Impact:** After changing the admin password, the attacker injected malicious JavaScript that prompted visitors to download `free_recipes_update.exe`, redirected browsers to `greatrecipesforme.com`, and degraded user system performance.
+* **Detection & Verification:** Multiple customer helpdesk complaints triggered an investigation in an isolated sandbox environment, where `tcpdump` packet captures confirmed the DNS queries, malicious file download, and external redirection.
+
+### 🛡️ Security Recommendation
+* **Control:** Implement a strict **Account Lockout Policy (Limiting Failed Login Attempts)** paired with strong, non-default password requirements.
+* **Justification:** Limiting consecutive failed login attempts blocks automated password-guessing scripts after a few tries, stopping brute force attacks before valid credentials can be compromised.
