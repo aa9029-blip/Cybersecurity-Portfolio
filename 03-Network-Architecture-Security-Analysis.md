@@ -99,3 +99,21 @@ Following a security breach involving unauthorized access to sensitive customer 
    - **Security Impact:** Mitigates brute-force attacks and prevents attackers from easily guessing user or administrative credentials.
 
 📄 **[Download Full Security Risk Assessment Report (PDF)](./Security%20risk%20assessment%20report.pdf)**
+---
+
+### 🛡️ Case Study 5: ICMP Flood DoS & NIST Incident Response Analysis
+
+#### 📌 Incident Overview
+* **Attack Type:** Denial-of-Service (DoS) via ICMP Ping Flood
+* **Root Cause / Vulnerability:** Unconfigured firewall lacking rate-limiting and source validation
+* **Affected Systems:** Internal network infrastructure and connected services
+* **Framework Applied:** NIST Cybersecurity Framework (CSF)
+
+#### 🔍 NIST CSF Incident Breakdown
+* **Identify:** Audited the network infrastructure and identified an unconfigured firewall that allowed an attacker to flood the internal network with high-volume ICMP ping requests, disrupting connected services.
+* **Protect:** Configured the firewall with strict security rules to enforce rate limiting on incoming ICMP packets and enabled source IP address verification to block spoofed traffic.
+* **Detect:** Deployed network monitoring software alongside an Intrusion Detection/Prevention System (IDS/IPS) to continuously monitor traffic, flag abnormal spikes in ICMP requests, and alert the security team in real time.
+* **Respond:** Immediately identified and blocked the malicious source IP addresses at the firewall and activated the IPS to filter and drop suspicious ICMP traffic, containing the attack.
+* **Recover:** Restored normal network operations, verified and applied necessary system updates, and conducted penetration testing to confirm the new firewall and IPS configurations effectively mitigated the vulnerability.
+
+[📄 Download Full Incident Report (PDF)](./Incident%20report%20analysis.pdf)
