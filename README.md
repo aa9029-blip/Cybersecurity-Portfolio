@@ -23,7 +23,7 @@ I am a **Faculty of Science student majoring in Chemistry & Physics**, applying 
 | 04 | Linux File Permissions & Access Control | Linux Administration | ⚪ Upcoming |
 | 05 | SQL Filtering for Security Investigations | Database Querying & Log Analysis | ⚪ Upcoming |
 | 06 | Small Business Vulnerability Assessment | Vulnerability Management | ⚪ Upcoming |
-| 07 | Incident Handler's Journal | Incident Response & Documentation | ⚪ Upcoming |
+| 07 | [Incident Handler's Journal](./Incident%20report%20analysis.pdf) | Incident Response & Documentation | 🟢 Completed |
 | 08 | Python Log & Text File Parser | Security Automation with Python | ⚪ Upcoming |
 | 09 | Technical Cybersecurity Resume | Career Readiness | ⚪ Upcoming |
 
